@@ -1411,6 +1411,48 @@
   confidence: high
   source_notes:
     - Consistent across CV and Applied AI resume drafts.
+- id: volant-ai-family-service-launch
+  company: Volant AI Solutions
+  role: Founder
+  timeframe: 2026-present
+  category: founding
+  themes:
+    - entrepreneurship
+    - AI enablement
+    - AI literacy
+    - service design
+    - privacy
+  raw_fact: Founded Volant AI Solutions in November 2026 and launched its first service, Volant AI for Families, an in-person AI advisory service for families and individuals in and around Glen Rock, NJ. Helpers for scheduling, sorting and reminders are set up together with the family on the family's own accounts, and clients type their own passwords.
+  context: The service is opening winter 2026 to 2027 and taking requests for January 2027 visits; no delivered client work is claimed.
+  resume_bullets:
+    standard: Launched Volant AI for Families, an in-person advisory service that sets up AI helpers for scheduling, sorting, and reminders with families, on their own accounts.
+  evidence:
+    - https://volantaisolutions.com/
+    - VolantTyler/volant-ai-families index.md and services.json
+  target_roles:
+    - portfolio-focused
+  confidence: high
+  source_notes:
+    - docs/intake/2026-12-21-volant-ai-solutions-founder-role.md
+- id: volant-ai-agent-readable-site
+  company: Volant AI Solutions
+  role: Founder
+  timeframe: 2026-present
+  category: founding
+  themes:
+    - agent-readable content
+    - structured data
+  raw_fact: The Volant AI Solutions site publishes its services and booking steps for AI assistants as well as people, through llms.txt, a Markdown copy of the site, and a services.json file that includes rules for assistants.
+  resume_bullets:
+    standard: Published the business site for both people and AI assistants, with services and booking rules available as structured data.
+  evidence:
+    - https://volantaisolutions.com/llms.txt
+    - https://volantaisolutions.com/services.json
+  target_roles:
+    - portfolio-focused
+  confidence: high
+  source_notes:
+    - docs/intake/2026-12-21-volant-ai-solutions-founder-role.md
 - id: volant-business-founding
   company: Volant Web Design
   role: Founder & Web Developer

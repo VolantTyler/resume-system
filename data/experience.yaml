@@ -69,6 +69,22 @@
     - stack-overlord
     - state-of-ai-briefing
     - iblueprint-embeddings
+- id: volant-ai-solutions-founder
+  company: Volant AI Solutions
+  title: Founder
+  location: Glen Rock, NJ
+  start_date: 2026-11
+  end_date: present
+  role_summary: Founded a business that brings practical AI home. Its first service, Volant AI for
+    Families, helps families and individuals set up AI helpers for scheduling, sorting, and reminders,
+    working in person and on their own accounts.
+  technologies: []
+  major_projects:
+    - Volant AI for Families
+  accomplishment_ids:
+    - volant-ai-family-service-launch
+    - volant-ai-agent-readable-site
+  project_ids: []
 - id: nami-front-end-developer
   company: NAMI
   title: Front-End Developer

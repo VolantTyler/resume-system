@@ -526,12 +526,15 @@
   label: Portfolio-Focused Software Engineer
   summary_variant: full-stack-engineer
   experience_ids:
+    - volant-ai-solutions-founder
     - independent-rnd-applied-ai
     - nami-front-end-developer
     - charity-navigator-software-engineer
     - charity-navigator-frontend
     - volant-founder-2017
   accomplishment_ids:
+    - volant-ai-family-service-launch
+    - volant-ai-agent-readable-site
     - graic-crewai-supervisor-routing
     - graic-slack-fastapi-backend
     - knowledge-vault-mcp-server
@@ -575,3 +578,5 @@
       note: Enriched Stack Overlord from repo README/PRD; set portfolio_visible true.
     - date: 2026-10-07
       note: Added State of AI Briefing (portfolio_visible, live + repo links).
+    - date: 2026-12-21
+      note: Added founder role at Volant AI Solutions (started November 2026).

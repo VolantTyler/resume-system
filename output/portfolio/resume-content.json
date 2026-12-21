@@ -376,6 +376,16 @@
     }  ],
   "experience": [
     {
+      "id": "volant-ai-solutions-founder",
+      "company": "Volant AI Solutions",
+      "title": "Founder",
+      "location": "Glen Rock, NJ",
+      "startDate": "2026-11",
+      "endDate": "Present",
+      "summary": "Founded a business that brings practical AI home. Its first service, Volant AI for Families, helps families and individuals set up AI helpers for scheduling, sorting, and reminders, working in person and on their own accounts.",
+      "technologies": [],
+      "bullets": ["Launched Volant AI for Families, an in-person advisory service that sets up AI helpers for scheduling, sorting, and reminders with families, on their own accounts.","Published the business site for both people and AI assistants, with services and booking rules available as structured data."]
+    },    {
       "id": "independent-rnd-applied-ai",
       "company": "Independent R&D",
       "title": "Applied AI Developer",
@@ -428,6 +438,22 @@
     }  ],
   "selectedAccomplishments": [
     {
+      "id": "volant-ai-family-service-launch",
+      "company": "Volant AI Solutions",
+      "timeframe": "2026-present",
+      "bullet": "Launched Volant AI for Families, an in-person advisory service that sets up AI helpers for scheduling, sorting, and reminders with families, on their own accounts.",
+      "themes": ["entrepreneurship","AI enablement","AI literacy","service design","privacy"],
+      "technologies": [],
+      "confidence": "high"
+    },    {
+      "id": "volant-ai-agent-readable-site",
+      "company": "Volant AI Solutions",
+      "timeframe": "2026-present",
+      "bullet": "Published the business site for both people and AI assistants, with services and booking rules available as structured data.",
+      "themes": ["agent-readable content","structured data"],
+      "technologies": [],
+      "confidence": "high"
+    },    {
       "id": "graic-crewai-supervisor-routing",
       "company": "Independent R&D",
       "timeframe": "2026",
@@ -606,7 +632,7 @@
       "credential": "Enterprise Design Thinking Practitioner",
       "note": "Jun 2021"
     }  ],
-  "generatedAt": "2026-10-07T16:09:40.771Z",
+  "generatedAt": "2026-12-21T19:51:24.348Z",
   "versionId": "portfolio-v1",
   "targetId": "portfolio-focused"
 }
