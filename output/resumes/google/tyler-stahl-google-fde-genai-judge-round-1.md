@@ -5,7 +5,7 @@
 **Résumé version:** `tyler-stahl-google-fde-genai`
 **Round:** 1
 **Model:** `stub`
-**Generated:** 2026-12-21
+**Generated:** 2026-10-07
 
 ## Verdict
 
