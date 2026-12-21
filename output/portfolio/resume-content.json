@@ -33,7 +33,7 @@
       "technologies": ["Google ADK 2.0","Python","Pydantic","Google Gemini","Vertex AI","Gemma","Ollama","Firebase","Firebase Cloud Functions","Cloud Firestore","Firebase Authentication","React","Vite","Google Calendar API","OpenTelemetry"],
       "outcomes": ["Capstone writeup published on Kaggle for the vibecoding agents competition.","Public demo app and GitHub repository with CLI and Firebase web modes.","Deterministic eval harness with absolute quality gates (e.g., 90% triager accuracy, 80% workflow pass rate) and baseline regression tracking."],
       "portfolioVisible": true,
-      "portfolioHeadline": "LLM Reasoning with Human Decisions & PII Masking",
+      "portfolioHeadline": "Family Scheduling Agent with Human Review & PII Masking",
       "portfolioBlurb": "A multi-agent scheduling concierge that masks PII before inference and pauses for a human when its confidence drops below 80%, turning messy family email into a reconciled calendar.",
       "portfolioImage": "insummery-dashboard.png",
       "portfolioLinks": [
@@ -606,7 +606,7 @@
       "credential": "Enterprise Design Thinking Practitioner",
       "note": "Jun 2021"
     }  ],
-  "generatedAt": "2026-10-07T16:09:40.771Z",
+  "generatedAt": "2026-12-21T19:53:08.393Z",
   "versionId": "portfolio-v1",
   "targetId": "portfolio-focused"
 }

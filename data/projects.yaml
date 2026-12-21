@@ -89,7 +89,7 @@
   portfolio_visible: true
   # The descriptive headline is deliberate: "InSummery.AI" stays as `name` and
   # renders as the card subtitle.
-  portfolio_headline: LLM Reasoning with Human Decisions & PII Masking
+  portfolio_headline: Family Scheduling Agent with Human Review & PII Masking
   portfolio_blurb: A multi-agent scheduling concierge that masks PII before inference and pauses for a human when its confidence drops below 80%, turning messy family email into a reconciled calendar.
   portfolio_image: insummery-dashboard.png
   portfolio_links:

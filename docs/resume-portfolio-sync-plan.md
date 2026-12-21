@@ -102,7 +102,7 @@ entries, and `npm run validate` passes.
   `portfolio_image`, `portfolio_links`, `portfolio_featured`. Anything without a headline falls back
   to `name`.
 - Fill these in for the five visible projects — including
-  `portfolio_headline: LLM Reasoning with Human Decisions & PII Masking` on `insummery-ai`, which
+  `portfolio_headline: Family Scheduling Agent with Human Review & PII Masking` on `insummery-ai`, which
   keeps "InSummery.AI" as the card's subtitle.
 - Add `portfolio_facets` to skills — a many-to-many list drawn from a fixed vocabulary
   (`applied-ai`, `front-end`, `back-end`, `devops`). Absent, a skill inherits its existing category,
