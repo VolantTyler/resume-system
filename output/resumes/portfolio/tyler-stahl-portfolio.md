@@ -20,7 +20,7 @@ Founded a solo AI consultancy. Its first service, Volant AI for Families, is des
 
 - Published the business site for both people and AI assistants, with services and booking rules available as structured data.
 - Founded an AI advisory business and designed its first service, pairing a 90-minute in-person audit with remote build sessions to set up AI helpers for scheduling, sorting, and reminders.
-**Technologies:** Claude, Google Apps Script, Google Sheets
+**Technologies:** Claude, Google Sheets
 
 ### Applied AI Developer — Independent R&D
 
