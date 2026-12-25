@@ -75,15 +75,21 @@
   location: Glen Rock, NJ
   start_date: 2026-11
   end_date: present
-  role_summary: Founded a business that brings practical AI home. Its first service, Volant AI for
-    Families, helps families and individuals set up AI helpers for scheduling, sorting, and reminders,
-    working in person and on their own accounts.
-  technologies: []
+  role_summary: Founded a solo AI consultancy. Its first service, Volant AI for Families, is designed to
+    help busy families set up everyday AI tools for scheduling, sorting, and reminders while keeping
+    control of their own accounts.
+  technologies:
+    - Claude
+    - Google Sheets
   major_projects:
     - Volant AI for Families
   accomplishment_ids:
-    - volant-ai-family-service-launch
+    - volant-ai-household-problem-board
+    - volant-ai-scheduled-review-checks
     - volant-ai-agent-readable-site
+    - volant-ai-prompt-workflow-library
+    - volant-ai-comic-image-pipeline
+    - volant-ai-family-service-launch
   project_ids: []
 - id: nami-front-end-developer
   company: NAMI

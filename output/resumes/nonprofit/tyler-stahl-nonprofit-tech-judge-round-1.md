@@ -5,7 +5,7 @@
 **Résumé version:** `tyler-stahl-nonprofit-tech`
 **Round:** 1
 **Model:** `stub`
-**Generated:** 2026-12-21
+**Generated:** 2026-12-25
 
 ## Verdict
 

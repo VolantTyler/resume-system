@@ -13,6 +13,17 @@ Full-stack software engineer and applied AI developer specializing in bridging m
 
 ## Experience
 
+### Founder — Volant AI Solutions
+
+*2026-11 – Present* · Glen Rock, NJ
+Founded a solo AI consultancy. Its first service, Volant AI for Families, is designed to help busy families set up everyday AI tools for scheduling, sorting, and reminders while keeping control of their own accounts.
+
+- Directed the build, using Claude, of a public board where families submit and vote on household problems, with a daily AI review and human approval before anything is published.
+- Set up scheduled AI checks on follow-ups, bills, and pricing consistency that report findings and leave every decision to a person.
+- Published the business site for both people and AI assistants, with services and booking rules available as structured data.
+- Designed a privacy-first AI advisory service for families, pairing a 90-minute in-person audit with remote build sessions, where clients keep their own accounts and type their own passwords.
+**Technologies:** Claude, Google Sheets
+
 ### Applied AI Developer — Independent R&D
 
 *2026-02 – Present* · NJ

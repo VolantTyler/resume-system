@@ -13,6 +13,14 @@ Software engineer experienced in mission-driven platforms, stakeholder collabora
 
 ## Experience
 
+### Founder — Volant AI Solutions
+
+*2026-11 – Present* · Glen Rock, NJ
+Founded a solo AI consultancy. Its first service, Volant AI for Families, is designed to help busy families set up everyday AI tools for scheduling, sorting, and reminders while keeping control of their own accounts.
+
+- Founded an AI advisory business and designed its first service, pairing a 90-minute in-person audit with remote build sessions to set up AI helpers for scheduling, sorting, and reminders.
+**Technologies:** Claude, Google Sheets
+
 ### Front-End Developer — NAMI
 
 *2024-12 – 2026-01* · Remote
