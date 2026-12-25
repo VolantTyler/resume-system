@@ -1422,18 +1422,31 @@
     - AI literacy
     - service design
     - privacy
-  raw_fact: Founded Volant AI Solutions in November 2026 and launched its first service, Volant AI for Families, an in-person AI advisory service for families and individuals in and around Glen Rock, NJ. Helpers for scheduling, sorting and reminders are set up together with the family on the family's own accounts, and clients type their own passwords.
-  context: The service is opening winter 2026 to 2027 and taking requests for January 2027 visits; no delivered client work is claimed.
+  raw_fact: Founded Volant AI Solutions in November 2026 and designed its first service, Volant AI for Families, an AI advisory service for busy families in and around Glen Rock, NJ. The service pairs a 90-minute in-person audit with remote build sessions. Helpers for scheduling, sorting and reminders are set up together with the family on the family's own accounts, and clients type their own passwords.
+  context: The service has not publicly launched as of 2026-12-25, so bullets say founded and designed, not launched. No delivered client work is claimed.
   resume_bullets:
-    standard: Launched Volant AI for Families, an in-person advisory service that sets up AI helpers for scheduling, sorting, and reminders with families, on their own accounts.
+    standard: Founded an AI advisory business and designed its first service, pairing a 90-minute in-person audit with remote build sessions to set up AI helpers for scheduling, sorting, and reminders.
+    applied-ai: Designed a privacy-first AI advisory service for families, pairing a 90-minute in-person audit with remote build sessions, where clients keep their own accounts and type their own passwords.
   evidence:
     - https://volantaisolutions.com/
     - VolantTyler/volant-ai-families index.md and services.json
   target_roles:
+    - applied-ai-developer
+    - agentic-ai-engineer
+    - agentic-software-engineer
+    - forward-deployed-engineer
+    - ai-security-product
+    - full-stack-engineer
+    - frontend-engineer
+    - ui-engineer
+    - qa-minded-frontend
+    - nonprofit-tech
+    - laravel-livewire-engineer
     - portfolio-focused
   confidence: high
   source_notes:
     - docs/intake/2026-12-21-volant-ai-solutions-founder-role.md
+    - docs/intake/2026-12-25-volant-ai-solutions-update.md
 - id: volant-ai-agent-readable-site
   company: Volant AI Solutions
   role: Founder
@@ -1449,10 +1462,117 @@
     - https://volantaisolutions.com/llms.txt
     - https://volantaisolutions.com/services.json
   target_roles:
+    - applied-ai-developer
+    - agentic-ai-engineer
+    - agentic-software-engineer
+    - forward-deployed-engineer
+    - full-stack-engineer
+    - frontend-engineer
     - portfolio-focused
   confidence: high
   source_notes:
     - docs/intake/2026-12-21-volant-ai-solutions-founder-role.md
+- id: volant-ai-household-problem-board
+  company: Volant AI Solutions
+  role: Founder
+  timeframe: 2026-present
+  category: full-stack
+  themes:
+    - AI-assisted development
+    - user research
+    - community feedback
+    - human-in-the-loop controls
+  technologies:
+    - Claude
+    - Google Apps Script
+    - Google Sheets
+  raw_fact: Directed the build of a public board on the Volant AI Solutions website, live since December 2026, where families submit household problems or vote on them. It runs on Google Apps Script and Google Sheets, with a daily AI review and human approval before anything is published. Claude wrote much of the code, with Tyler directing, testing, deciding and approving.
+  resume_bullets:
+    standard: Directed the build, using Claude, of a public board where families submit and vote on household problems, backed by Google Apps Script and Google Sheets.
+    applied-ai: Directed the build, using Claude, of a public board where families submit and vote on household problems, with a daily AI review and human approval before anything is published.
+  evidence:
+    - Volant AI for Families project files, as reported 2026-12-25
+  target_roles:
+    - applied-ai-developer
+    - agentic-ai-engineer
+    - agentic-software-engineer
+    - forward-deployed-engineer
+    - full-stack-engineer
+    - frontend-engineer
+    - ui-engineer
+  confidence: medium
+  source_notes:
+    - docs/intake/2026-12-25-volant-ai-solutions-update.md
+- id: volant-ai-scheduled-review-checks
+  company: Volant AI Solutions
+  role: Founder
+  timeframe: 2026-present
+  category: applied-ai
+  themes:
+    - scheduled agents
+    - human-in-the-loop controls
+    - AI operations
+  technologies:
+    - Claude
+  raw_fact: Set up scheduled AI checks for the business that review follow-ups, bills, and consistency of prices and promises. The checks report and Tyler decides. Nothing is published or sent without human approval.
+  resume_bullets:
+    standard: Set up scheduled AI checks on follow-ups, bills, and pricing consistency that report findings and leave every decision to a person.
+  evidence:
+    - Volant AI for Families project files, as reported 2026-12-25
+  target_roles:
+    - applied-ai-developer
+    - agentic-ai-engineer
+    - agentic-software-engineer
+    - forward-deployed-engineer
+    - ai-security-product
+  confidence: medium
+  source_notes:
+    - docs/intake/2026-12-25-volant-ai-solutions-update.md
+- id: volant-ai-prompt-workflow-library
+  company: Volant AI Solutions
+  role: Founder
+  timeframe: 2026-present
+  category: applied-ai
+  themes:
+    - prompt engineering
+    - workflow design
+  technologies:
+    - Claude
+    - Google Sheets
+  raw_fact: Directed the creation, using Claude, of a library of 30+ family prompts and workflows kept in Google Sheets. Some are tested and some are still in review.
+  resume_bullets:
+    standard: Directed the creation, using Claude, of a library of 30+ AI prompts and workflows for family logistics, with testing and review under way.
+  evidence:
+    - Volant AI for Families project files, as reported 2026-12-25
+  target_roles:
+    - applied-ai-developer
+    - agentic-ai-engineer
+    - agentic-software-engineer
+    - forward-deployed-engineer
+  confidence: medium
+  source_notes:
+    - docs/intake/2026-12-25-volant-ai-solutions-update.md
+- id: volant-ai-comic-image-pipeline
+  company: Volant AI Solutions
+  role: Founder
+  timeframe: 2026-present
+  category: applied-ai
+  themes:
+    - image generation
+    - content pipeline
+    - style guide
+  technologies:
+    - Google Gemini
+  raw_fact: Directed an illustrated comic pipeline that uses Google's Gemini image model, with a style guide and proofing, and feeds a live gallery on the business website.
+  resume_bullets:
+    standard: Directed an illustrated comic pipeline on Google's Gemini image model, with a style guide and proofing steps, feeding a live website gallery.
+  evidence:
+    - Volant AI for Families project files, as reported 2026-12-25
+  target_roles:
+    - applied-ai-developer
+  confidence: medium
+  source_notes:
+    - docs/intake/2026-12-25-volant-ai-solutions-update.md
 - id: volant-business-founding
   company: Volant Web Design
   role: Founder & Web Developer

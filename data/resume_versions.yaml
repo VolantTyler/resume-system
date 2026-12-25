@@ -3,12 +3,17 @@
   label: Applied AI Developer
   summary_variant: applied-ai-developer
   experience_ids:
+    - volant-ai-solutions-founder
     - independent-rnd-applied-ai
     - nami-front-end-developer
     - charity-navigator-software-engineer
     - charity-navigator-frontend
     - volant-founder-2017
   accomplishment_ids:
+    - volant-ai-scheduled-review-checks
+    - volant-ai-household-problem-board
+    - volant-ai-agent-readable-site
+    - volant-ai-family-service-launch
     - graic-crewai-supervisor-routing
     - graic-slack-fastapi-backend
     - graic-gdocs-drive-integration
@@ -68,6 +73,8 @@
       note: Enriched Stack Overlord from repo README/PRD — webhook ledger, GPT-5.6 diagnosis, demo mode.
     - date: 2026-10-07
       note: Added State of AI Briefing living industry dashboard (portfolio-visible).
+    - date: 2026-12-25
+      note: Added founder role at Volant AI Solutions.
 - id: tyler-stahl-deloitte-agentic-ai
   target_id: agentic-ai-engineer
   label: Agentic AI Engineer
@@ -368,12 +375,16 @@
   label: Full-Stack Engineer
   summary_variant: full-stack-engineer
   experience_ids:
+    - volant-ai-solutions-founder
     - independent-rnd-applied-ai
     - nami-front-end-developer
     - charity-navigator-software-engineer
     - charity-navigator-frontend
     - volant-founder-2017
   accomplishment_ids:
+    - volant-ai-household-problem-board
+    - volant-ai-agent-readable-site
+    - volant-ai-family-service-launch
     - graic-crewai-supervisor-routing
     - graic-slack-fastapi-backend
     - graic-gdocs-drive-integration
@@ -432,17 +443,23 @@
       note: Added Stack Overlord, NAMI UX prototyping, CN Sequelize/MySQL, and Docker CI/CD.
     - date: 2026-09-03
       note: Enriched Stack Overlord from repo README/PRD — webhook ledger, GPT-5.6 diagnosis, demo mode.
+    - date: 2026-12-25
+      note: Added founder role at Volant AI Solutions.
 - id: tyler-stahl-frontend-engineer
   target_id: frontend-engineer
   label: Front-End Engineer
   summary_variant: frontend-engineer
   experience_ids:
+    - volant-ai-solutions-founder
     - independent-rnd-applied-ai
     - nami-front-end-developer
     - charity-navigator-software-engineer
     - charity-navigator-frontend
     - volant-founder-2017
   accomplishment_ids:
+    - volant-ai-household-problem-board
+    - volant-ai-agent-readable-site
+    - volant-ai-family-service-launch
     - insummery-gap-analysis-calendar
     - insummery-firebase-production
     - nami-design-component-library
@@ -479,16 +496,20 @@
       note: Added InSummery.AI dashboard/UX accomplishments.
     - date: 2026-08-04
       note: Added NAMI UX prototyping, CN Sequelize/MySQL, and Docker CI/CD.
+    - date: 2026-12-25
+      note: Added founder role at Volant AI Solutions.
 - id: tyler-stahl-nonprofit-tech
   target_id: nonprofit-tech
   label: Nonprofit Technology Engineer
   summary_variant: nonprofit-tech
   experience_ids:
+    - volant-ai-solutions-founder
     - nami-front-end-developer
     - charity-navigator-software-engineer
     - charity-navigator-frontend
     - volant-founder-2017
   accomplishment_ids:
+    - volant-ai-family-service-launch
     - nami-design-component-library
     - nami-event-planning-ux-prototyping
     - nami-cypress-testing-leadership
@@ -521,6 +542,8 @@
       note: Added CMO marketing partnership accomplishment.
     - date: 2026-08-04
       note: Added NAMI UX prototyping, CN Sequelize/MySQL, and Docker CI/CD.
+    - date: 2026-12-25
+      note: Added founder role at Volant AI Solutions.
 - id: portfolio-v1
   target_id: portfolio-focused
   label: Portfolio-Focused Software Engineer
@@ -580,3 +603,5 @@
       note: Added State of AI Briefing (portfolio_visible, live + repo links).
     - date: 2026-12-21
       note: Added founder role at Volant AI Solutions (started November 2026).
+    - date: 2026-12-25
+      note: Reworded the Volant AI Solutions founder role (founded, not launched).

@@ -13,6 +13,16 @@ Full-stack software engineer with experience shipping React/TypeScript and Larav
 
 ## Experience
 
+### Founder — Volant AI Solutions
+
+*2026-11 – Present* · Glen Rock, NJ
+Founded a solo AI consultancy. Its first service, Volant AI for Families, is designed to help busy families set up everyday AI tools for scheduling, sorting, and reminders while keeping control of their own accounts.
+
+- Directed the build, using Claude, of a public board where families submit and vote on household problems, backed by Google Apps Script and Google Sheets.
+- Published the business site for both people and AI assistants, with services and booking rules available as structured data.
+- Founded an AI advisory business and designed its first service, pairing a 90-minute in-person audit with remote build sessions to set up AI helpers for scheduling, sorting, and reminders.
+**Technologies:** Claude, Google Apps Script, Google Sheets
+
 ### Applied AI Developer — Independent R&D
 
 *2026-02 – Present* · NJ
